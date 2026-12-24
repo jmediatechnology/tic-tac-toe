@@ -1,21 +1,20 @@
 # Tic-Tac-Toe
 
+![tests](https://github.com/jmediatechnology/tic-tac-toe/actions/workflows/tests.yml/badge.svg)
+
 After 12+ years of PHP (Symfony) and JavaScript/TypeScript, I built this game to learn Python.
 
-Tic-Tac-Toe grew over couple versions, from a first working script to a tested, refactored project 
+Tic-Tac-Toe grew over several versions, from a first working script to a tested, refactored project 
 with 100% test coverage and a rule-based computer opponent.
 
-# Features
+## Features
 
 - Game types: Human vs Computer (default) and Human vs Human
 - Difficulty levels: easy (random moves) and hard (rule-based AI)
 - Manual Player names
 - Manual Character choice of 'X' or 'O'  
 - Winner starts the next round
-- Statistics for each session, shown as an ASCII table when game quits 
-
-The program is (mostly) deterministic; input always leads to predictable output. 
-Though it has a level of randomness in it (in a stalemate).
+- Statistics for each session, shown as an ASCII table when game quits
 
 ## How the computer plays
 
@@ -28,20 +27,21 @@ Fork defense or minimax is the next step.
 
 See in `src/ml/ComputerPlayer` method `get_smart_key`. 
 
-# How to run (with Docker)
+## How to run (with Docker)
 
 ```
 docker build -t tictactoe . 
 docker run -it --rm --name tictactoe-running tictactoe  
 ```
 
-# How to run (without Docker)
+## How to run (without Docker)
 
 ```
 python TicTacToe.py 
+python3 TicTacToe.py 
 ```
 
-# Test
+## Test
 
 First navigate to project dir. 
 
@@ -50,7 +50,7 @@ pytest tests/
 pytest tests/ml/test_computer_player.py
 ```
 
-# Coverage 
+## Coverage 
 
 Create coverage report:
 ```
