@@ -1,0 +1,10 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.coverage.report]
+exclude_also = [
+    "def getFloat",
+    "def getInteger",
+    "def getString",
+    "def getLetter",
+]
