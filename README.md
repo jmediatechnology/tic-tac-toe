@@ -1,6 +1,6 @@
 # Tic-Tac-Toe
 
-![tests](https://github.com/jmediatechnology/tic-tac-toe/actions/workflows/tests.yml/badge.svg)
+[![tests](https://github.com/jmediatechnology/tic-tac-toe/actions/workflows/tests.yaml/badge.svg)](https://github.com/jmediatechnology/tic-tac-toe/actions/workflows/tests.yaml)
 
 After 12+ years of PHP (Symfony) and JavaScript/TypeScript, I built this game to learn Python.
 
